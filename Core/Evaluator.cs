@@ -9,7 +9,7 @@ public class Evaluator
             return "Fizz";
         }
 
-        if (number == 5)
+        if (number % 5 == 0)
         {
             return "Buzz";
         }
