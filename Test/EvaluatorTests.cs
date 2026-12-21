@@ -33,6 +33,7 @@ public sealed class EvaluatorTests
 
     [TestMethod]
     [DataRow(5)]
+    [DataRow(10)]
     public void DivisibleByFive_ReturnsBuzz(int number)
     {
         // arrange
