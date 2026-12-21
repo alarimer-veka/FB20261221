@@ -44,4 +44,17 @@ public sealed class EvaluatorTests
         // assert
         Assert.AreEqual("Buzz", result);
     }
+
+    [TestMethod]
+    [DataRow(15)]
+    public void DivisibleByBothThreeAndFive_ReturnsFizzBuzz(int number)
+    {
+        // arrange
+
+        // act
+        var result = FizzBuzz.Core.Evaluator.Evaluate(number);
+
+        // assert
+        Assert.AreEqual("FizzBuzz", result);
+    }
 }
