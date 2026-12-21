@@ -19,6 +19,7 @@ public sealed class EvaluatorTests
 
     [TestMethod]
     [DataRow(3)]
+    [DataRow(6)]
     public void DivisibleByThree_ReturnsFizz(int number)
     {
         // arrange
