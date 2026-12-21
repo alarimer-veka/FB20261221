@@ -16,4 +16,17 @@ public sealed class EvaluatorTests
         //assert
         Assert.AreEqual(number.ToString(), result);
     }
+
+    [TestMethod]
+    [DataRow(3)]
+    public void DivisibleByThree_ReturnsFizz(int number)
+    {
+        // arrange
+
+        // act
+        var result = FizzBuzz.Core.Evaluator.Evaluate(number);
+
+        // assert
+        Assert.AreEqual("Fizz", result);
+    }
 }
