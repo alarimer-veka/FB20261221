@@ -47,6 +47,7 @@ public sealed class EvaluatorTests
 
     [TestMethod]
     [DataRow(15)]
+    [DataRow(30)]
     public void DivisibleByBothThreeAndFive_ReturnsFizzBuzz(int number)
     {
         // arrange
